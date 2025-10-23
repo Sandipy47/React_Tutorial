@@ -1,0 +1,16 @@
+.card{
+  margin-top: 40px;
+  background-color: pink;
+  color: black;
+  text-decoration-color: black ;
+  align-items: center;
+  padding: 20px;
+  border-radius: 10px;
+  width:50%;
+}
+
+.navbar{
+  background-color: burlywood;
+  color: aliceblue;
+  padding: 20px;
+}
