@@ -1,0 +1,40 @@
+.parent{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+
+.card{
+    color: aliceblue;
+    padding: 10px;
+    border: 2px solid white;
+    border-radius: 20px;
+    width: 400px;
+    align-items: center;
+    margin: 30px;
+}
+
+.card h1{
+    margin-left:100px ;
+}
+
+.card p{
+    margin-left:20px ;
+}
+
+.card img{
+    width: 100px;
+    height: 100px;
+    margin-left: 150px;
+    object-fit: cover;
+    border-radius: 50px;
+}
+.card button{
+    background-color: burlywood;
+    padding: 10px;
+    font-size: larger;
+    border-radius: 10px;
+    border: none;
+    margin-left: 150px;
+}
